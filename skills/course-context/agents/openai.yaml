@@ -1,4 +1,4 @@
 interface:
   display_name: "Course Context"
-  short_description: "Keep a sourced, private index of course work"
-  default_prompt: "Use $course-context to refresh my course index and show what changed."
+  short_description: "Index course sources and tutor toward mastery"
+  default_prompt: "Use $course-context to help with my courses: refresh sources or tutor me from the verified materials, depending on my request."

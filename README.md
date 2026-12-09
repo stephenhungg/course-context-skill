@@ -1,6 +1,6 @@
 # Course Context
 
-A Codex skill and small local runner for a source-backed school index. It helps answer “what changed?”, “what is due?”, and “which sources could not be checked?” without publishing your coursework, grades, or credentials.
+A Codex skill and small local runner for a source-backed school index and tutoring from course materials. It helps answer “what changed?”, “what is due?”, and “which sources could not be checked?”, then supports lecture-by-lecture study without publishing your coursework, grades, or credentials.
 
 The public repository is a **portable starter**, not a copy of anyone's private semester folder. It reads Canvas course metadata, assignments, announcements, modules, pages, files, quizzes, discussions, and course calendar events; checks configured public URLs for content changes; and accepts tightly scoped captures from connected tools. It does **not** log in to Gmail, Gradescope, Drive, or a browser by itself, extract lecture transcripts, submit work, or create calendar events.
 
@@ -48,6 +48,12 @@ If you configured this starter before version 0.2, add `term_window` to your pri
 ### Already have a course-index workflow?
 
 You do not need to replace it with this starter runner. Install the skill, open your existing semester workspace, and ask Codex to use `$course-context` for a refresh. The skill reads a local `course-index-workflow.md` first and follows that workspace's stricter source registry, connector procedures, and runner. Keep its private caches and credentials where they are. The generic `init`/`sync` commands above are for a new portable workspace; they do not migrate or recreate an existing multi-connector setup automatically.
+
+## Studying with the skill
+
+Ask, for example: “Use $course-context to tutor me through the final's lectures in order, with diagrams and practice after each lecture.” The skill reads the relevant materials, diagnoses your starting point, explains unfamiliar ideas simply, and asks one question at a time. Progress requires independent answers and delayed recall; “I get it” alone does not count as mastery. After the lectures, use mixed practice to check whether you can choose and apply the right concepts.
+
+Say “just tell me” for a direct answer, “show progress” for the skill map, or “save state” to preserve the session in your private course workspace. Ordinary one-off explanations do not trigger a quiz. See [tutoring guidance](skills/course-context/references/tutoring.md) for the full workflow and upstream attribution. Tutoring does not change the runner or bypass course AI-use rules.
 
 ## Connected-source captures
 
